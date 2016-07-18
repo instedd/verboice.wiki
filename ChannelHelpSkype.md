@@ -1,6 +1,6 @@
 # Creating a Skype channel
 
-*Skype channels are not created with your Skype account username and password.* Instead, you need to procure a [Skype Connect](http://www.skype.com/intl/en-us/business/skype-connect/) account and set up a channel by following the steps detailed below.
+*Skype channels are not created with your Skype account username and password.* Instead, you need to procure a [Skype Connect](https://manager.skype.com/) account and set up a channel by following the steps detailed below.
 
 ## Creating a Skype Manager Account
 
@@ -8,7 +8,11 @@ The first step is to create a [Skype Manager](https://manager.skype.com/) accoun
 
 ## Create a Skype Connect Profile
 
-Once on your Skype Manager dashboard, navigate to Features, and then choose Skype Connect. Once there, set up a new SIP Profile. You will need to create a Channel for it, assign some credit for Outgoing Calls, and assign a Skype Number if you want to support Incoming Calls. Note that the both the Channel and the Number have a recurring monthly fee.
+Once on your Skype Manager dashboard, navigate to Features, and then choose Skype Connect. 
+
+Once there, set up a new [SIP Profile](https://manager.skype.com/features/sip). 
+
+You will need to create a Channel for it, assign some credit for Outgoing Calls, and assign a Skype Number if you want to support Incoming Calls. Note that the both the Channel and the Number have a recurring monthly fee.
 
 In the SIP Profile details, you will find an option to see the Authentication Details. From here you will be able to retrieve the SIP User (a long number) and request to generate a Password which will be delivered to you via email.
 
