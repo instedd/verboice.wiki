@@ -52,6 +52,7 @@ Install Passenger module and enable in Apache doing:
 
 ```
 #!bash
+sudo gem install rack -v=1.6.4 
 sudo gem install passenger --no-ri --no-rdoc
 sudo passenger-install-apache2-module -a
 sudo sh -c 'passenger-install-apache2-module --snippet > /etc/apache2/mods-available/passenger.load'
