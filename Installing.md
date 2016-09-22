@@ -10,14 +10,7 @@
 ## Manually ##
 
 ### Erlang ###
-Verboice requires Erlang R16 and Ubuntu comes with an older version. To properly satisfy this requirement, install first the packages from Erlang Solutions:
-
-```
-#!bash
-wget --no-check-certificate https://packages.erlang-solutions.com/erlang-solutions_1.0_all.deb
-sudo dpkg -i erlang-solutions_1.0_all.deb
-sudo apt-get update
-```
+Verboice requires Erlang R17 and Ubuntu comes with an older version. To properly satisfy this requirement, install first the packages from Erlang Solutions.
 
 ### Packages ###
 Now it's time to install the required packages:
