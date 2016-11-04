@@ -1,7 +1,5 @@
 = Verboice API =
 
-<<toc>>
-
 == Libraries ==
 
 There are some libraries for accessing this API in several languages:
@@ -47,6 +45,34 @@ These can be specified with query parameters. For example, to define an "age" va
   * **not_before** to specify that the call must not be issued before a date (for example: '2012-01-02 10:11:12')
   * **not_after** to specify that the call must not be issued after a date (for example: '2012-01-02 10:11:12')
   * **time_zone** to specify a time zone for the previous parameter (for example: 'Buenos Aires')
+
+== Get info on a call ==
+
+{{{HTTP GET /api/calls/<call_ID>/details.json}}}
+
+Returns the following fields in a JSON object, new on 3.0:
+
+{{{
+call_id
+state
+project_id
+project_name
+started_at
+finished_at
+not_before
+direction
+channel_id
+channel_name
+call_flow_id
+call_flow_name
+contact_id
+contact_address
+schedule_id
+schedule_name
+fail_reason
+fail_code
+fail_details
+}}}
 
 == Get all contacts in a project ==
 
