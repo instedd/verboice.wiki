@@ -7,6 +7,14 @@
 
 [Vagrant](https://www.vagrantup.com/) provides an easy way of managing Virtual Machines. You will find a [Vagrantfile](https://github.com/instedd/verboice/blob/master/Vagrantfile) in the project's repository which will automatically provision a VM running Ubuntu 14.04. This may be the easiest way to set up your own Verboice instance.
 
+## Virtual Machines ##
+
+There are available Virtual Machines with Verboice pre-installed (built with Vagrant) that can be used with [VirtualBox](https://www.virtualbox.org/), a virtualisation software that is available for Windows, Mac and Linux. Simply download the Verboice image and [import it](https://www.virtualbox.org/manual/ch01.html#ovf).
+
+These VMs are also prepared to be used along with a [[local Voiceblue device|Gateway-Voiceblue]]. Ensure the second Network adapter is bridged to the Ethernet interface that is connected point-to-point to the Voiceblue gateway. The VM will use 192.168.1.10 as IP by default, so make sure your host computer uses a different IP to avoid any clashes.
+
+**(download links to be shared here soon)**
+
 ## Manually ##
 
 ### Erlang ###
