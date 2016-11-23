@@ -13,7 +13,7 @@ There are available Virtual Machines with Verboice pre-installed (built with Vag
 
 These VMs are also prepared to be used along with a [[local Voiceblue device|Gateway-Voiceblue]]. Ensure the second Network adapter is bridged to the Ethernet interface that is connected point-to-point to the Voiceblue gateway. The VM will use 192.168.1.10 as IP by default, so make sure your host computer uses a different IP to avoid any clashes.
 
-**(download links to be shared here soon)**
+* [Verboice 3.0 on Ubuntu Server 14.04](https://s3.amazonaws.com/downloads.instedd.org/verboice-3.0-20161122.ova) (default user vagrant, password vagrant)
 
 ## Manually ##
 
