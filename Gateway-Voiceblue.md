@@ -65,6 +65,7 @@ Once in the admin interface, navigate to Gateway Configuration, VoIP Parameters,
 * Password: the password you had specified when creating the channel
 * SIP proxy (IP->GSM): IP to Verboice server
 * SIP proxy (GSM->IP): IP to Verboice server
+* SIP registrar: IP to Verboice server
 
 You can check the IP to the Verboice server by running `ping verboice.instedd.org` in a terminal, and copying the IP.
 
