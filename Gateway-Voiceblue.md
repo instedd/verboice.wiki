@@ -76,7 +76,7 @@ section at Gateway Control.
 
 #### Receiving calls from cloud instance
 
-To receive calls via the Voiceblue, follow the same procedure as described [above](https://github.com/instedd/verboice/wiki/Gateway-Voiceblue#receiving-calls) in the _Receiving calls_ subsection of the _Local Verboice installation_ section of this document.
+To receive calls via the Voiceblue, follow the same procedure as described [above](https://github.com/instedd/verboice/wiki/Gateway-Voiceblue#receiving-calls) in the _Receiving calls_ subsection of the _With a local Verboice installation_ section of this document.
 
 ## Troubleshooting
 
