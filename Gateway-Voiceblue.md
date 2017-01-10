@@ -74,9 +74,9 @@ Note that if your Voiceblue is not directly connected to the internet, you might
 If the configuration is correct, you should see that the Gateway shows as Registered in the SIP registration
 section at Gateway Control.
 
-#### Receiving calls
+#### Receiving calls from cloud instance
 
-To receive calls via the Voiceblue, follow the same procedure as described above in the _Receiving calls_ section within the local Verboice installation.
+To receive calls via the Voiceblue, follow the same procedure as described [above](https://github.com/instedd/verboice/wiki/Gateway-Voiceblue#receiving-calls) in the _Receiving calls_ subsection of the _Local Verboice installation_ section of this document.
 
 ## Troubleshooting
 
