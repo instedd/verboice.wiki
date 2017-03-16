@@ -1,6 +1,6 @@
 # Install Verboice on Ubuntu #
 
-##Do you need this?##
+## Do you need this? ##
 [InSTEDD](http://instedd.org) provides a hosted [Verboice](http://verboice.instedd.org) server for free for non-commercial uses. We monitor, maintain, support and update this server but we won't be able to do the same with yours. You would only need to install your own server if you need to connect hardware modems to it or you are running a commercial application.
 
 ## Using Vagrant ##
