@@ -70,7 +70,7 @@ Now we will make the Verboice Number call the User number.
 From your project's Overview page, you can Enqueue new calls from Verboice. Choose the call flow you have just created, your sip2sip channel, and enter one or more phone numbers which will be called one by one by Verboice. Your SIP software should then ring and when picking up the call you should hear "Hello World".
 
 To programatically enqueue a call, you can also issue an authenticated GET request to
-`http://verboice.instedd.org/api/call?channel={ChannelName}&address={UserNumber}`, replacing {ChannelName} with the name you chose for the sip2sip channel, and {UserNumber} with the User Number.
+`http://verboice.instedd.org/api/call?channel={ChannelName}&address={UserNumber}`, replacing `{ChannelName}` with the name you chose for the sip2sip channel, and `{UserNumber}` with the User Number.
 
 ## Interacting with external applications
 
@@ -80,4 +80,6 @@ The simplest is for an external application to expose some web service calls tha
 
 See [[External Services]] for more information.
 
-Back when we created the Hello World application we chose the "Use a custom flow" mode. You can also choose "Use a callback URL". Selecting this option will tell Verboice to issue an HTTP POST request to an URL, having the reply that request's reply tell Verboice what to do next, similar to how [Read more about Callbacks](http://www.twilio.com/|Twilio]] works. [[Callbacks).
+Back when we created the Hello World application we chose the "Use a custom flow" mode. You can also choose "Use a callback URL". Selecting this option will tell Verboice to issue an HTTP POST request to an URL, having that request's reply tell Verboice what to do next, similar to how [Twilio](http://www.twilio.com/) works.
+
+[[Read more about Callbacks|Callbacks]]
