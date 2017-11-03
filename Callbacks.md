@@ -1,4 +1,4 @@
-= Callbacks =
+# Callbacks
 
 When you configure a Verboice Application to use a callback URL Verboice will issue an HTTP POST request to that URL with some parameters:
 
@@ -8,24 +8,24 @@ When you configure a Verboice Application to use a callback URL Verboice will is
 
 Your response must be an XML that will tell Verboice what to do next.
 
-If you have previously worked with [[http://www.twilio.com|Twilio]] you will notice that the parameters sent by Verboice have the same name. And in fact, the XML response should be [[http://www.twilio.com/docs/api/twiml/|TwiML]]. This is so you can reuse that knowledge if you happend to be using it and also to allow you to port your application to Verboice with minimal changes.
+If you have previously worked with [Twilio](http://www.twilio.com) you will notice that the parameters sent by Verboice have the same name. And in fact, the XML response should be [TwiML](http://www.twilio.com/docs/api/twiml/). This is so you can reuse that knowledge if you happen to be using it and also to allow you to port your application to Verboice with minimal changes.
 
 Currently Verboice supports the following TwiML verbs:
 
-  * Play
-  * Say
-  * Gather
-  * Redirect
-  * Hangup
+  * `Play`
+  * `Say`
+  * `Gather`
+  * `Redirect`
+  * `Hangup`
 
-Also there is a Verboice specific verb 'Bridge'. This verb allows to connect the current session with another session.
+Also there is a Verboice specific verb `Bridge`. This verb allows to connect the current session with another session.
 
 
 This will bridge the current session with the session 42342. After both sessions are bridged the sessions for Verboice are both ended.
 
-{{{
+```
 #!xml
 <Response>
   <Bridge session_id="42342" />
 </Response>
-}}}
+```
