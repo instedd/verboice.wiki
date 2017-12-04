@@ -43,7 +43,7 @@ Here you may find info on some more advanced topics on Verboice:
 * [[Integrate existing applications via external services|External-Services]]
 * [[Check usage statistics of your server|Usage-Statistics]]
 * [[Configure network if running Verboice inside a VM|VM-Network-Configuration]]
-* [[Pull collected data via its FLOIP API]|FLOIP]
+* [[Pull collected data via its FLOIP API]|FLOIP]]
 
 ## Contributing
 
