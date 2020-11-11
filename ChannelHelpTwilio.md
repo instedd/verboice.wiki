@@ -17,7 +17,7 @@ To configure a new Twilio Channel, go to the _Channels_ tab and choose to create
 * Account SID and Token: Your Twilio API Credentials. You may find them under the option _Show API Credentials_ in your [Twilio Voice, SMS & MMS page](https://www.twilio.com/user/account/voice-sms-mms).
 * Number: Twilio phone number associated to this channel.
 * Limit: Number of concurrent outgoing calls; by default 1.
-
+* Base URL: default is `https://api.twilio.com/2010-04-01/` other [Twilio Edge Locations](https://www.twilio.com/docs/voice/api) can de used 
 After a few minutes, in the Channels section, the gray icon next to the newly configured Twilio should turn green, indicating that configuration was successful.
 
 ## Working with trial accounts
