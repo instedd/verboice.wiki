@@ -1,6 +1,6 @@
 # Twilio
 
-[Twilio](www.twilio.com) is a cloud based tool that allows software developers to programmatically make and receive phone calls and send and receive text messages using its web service APIs. Twilio's services are accessed over HTTP and are billed based on usage.
+[Twilio](www.twilio.com) is a cloud-based tool that allows software developers to programmatically make and receive phone calls and send and receive text messages using its web service APIs. Twilio's services are accessed over HTTP and are billed based on usage.
 
 ## Creating a Twilio account
 
@@ -15,10 +15,11 @@ To configure a new Twilio Channel, go to the _Channels_ tab and choose to create
 * Name: A friendly name for the channel, so you can identify it.
 * Call flow for incoming calls: The call flow, defined in the Call Flow section of a Project, that will be executed when a call is _received_ by Verboice via this channel.
 * Account SID and Token: Your Twilio API Credentials. You may find them under the option _Show API Credentials_ in your [Twilio Voice, SMS & MMS page](https://www.twilio.com/user/account/voice-sms-mms).
-* Number: Twilio phone number associated to this channel.
+* Number: Twilio phone number associated with this channel.
 * Limit: Number of concurrent outgoing calls; by default 1.
 * Base URL: default is `https://api.twilio.com/2010-04-01/` other [Twilio Edge Locations](https://www.twilio.com/docs/voice/api) can de used 
-After a few minutes, in the Channels section, the gray icon next to the newly configured Twilio should turn green, indicating that configuration was successful.
+
+After a few minutes, in the Channels section, the grey icon next to the newly configured Twilio should turn green, indicating that configuration was successful.
 
 ## Working with trial accounts
 
